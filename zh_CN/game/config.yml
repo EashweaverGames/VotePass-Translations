@@ -1,12 +1,12 @@
 # VotePass-Game-config-分区端配置
 
-# 适用插件版本：1.3.0+ (https://github.com/ArtformGames/VotePass/releases)
-# 插件作者：ArtformGames (https://github.com/ArtformGames)
-# 插件项目地址：https://github.com/ArtformGames/VotePass
+# 适用插件版本：1.3.0+ (https://github.com/EashweaverGames/VotePass/releases)
+# 插件作者：EashweaverGames (https://github.com/EashweaverGames)
+# 插件项目地址：https://github.com/EashweaverGames/VotePass
 
 # 简体中文语言版本：1.0.6
 # 简体中文语言工作：MingGre、Sraconni
-# 语言项目地址：https://github.com/ArtformGames/VotePass-Translations
+# 语言项目地址：https://github.com/EashweaverGames/VotePass-Translations
 
 # 配置内容: 服务器标识ID、数据库连接信息、投票超时配置、投票比例配置、投票权获取条件、音效、UI信息配置（玩家和管理员)
 # 白名单通过步骤: 从数据库同步拉取来自大厅的问卷 → 提示有投票权的玩家参与 → 玩家投票 → 赞成÷总票数并比对通过比例 → 通过/驳回白名单申请

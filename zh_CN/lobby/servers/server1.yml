@@ -1,12 +1,12 @@
 # VotePass-Lobby-customserver
 
-# 适用插件版本：1.2.0+ (https://github.com/ArtformGames/VotePass/releases)
-# 插件作者：ArtformGames (https://github.com/ArtformGames)
-# 插件项目地址：https://github.com/ArtformGames/VotePass
+# 适用插件版本：1.2.0+ (https://github.com/EashweaverGames/VotePass/releases)
+# 插件作者：EashweaverGames (https://github.com/EashweaverGames)
+# 插件项目地址：https://github.com/EashweaverGames/VotePass
 
 # 简体中文语言版本：1.0.4.3
 # 简体中文语言工作：MingGre、Sraconni
-# 语言项目地址：https://github.com/ArtformGames/VotePass-Translations
+# 语言项目地址：https://github.com/EashweaverGames/VotePass-Translations
 
 # 配置内容: 分区ID，分区问卷详细内容(规则、问题等)
 # 玩家申请白名单步骤: 命令(可以用其他菜单插件执行)打开申请页面→同意规则→回答每个问题→提交问卷
